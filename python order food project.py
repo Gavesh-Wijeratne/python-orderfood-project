@@ -10,7 +10,7 @@ Original file is located at
 total = 0
 
 while True:
-    print("\nMenu: 1.Burger(500), 2.Pizza(1000), 3.Juice(300)")
+    print("\nMenu: 1.Burger(500), 2.Pizza(1000), 3.Juice(300), 4.Sandwich(250)")
 
     item = input("Enter item number: ").lower()
     qty = int(input("Enter quantity: "))
@@ -21,6 +21,8 @@ while True:
         price = 1000
     elif item == "3":
         price = 300
+    elif item == "4":
+        price = 250
     else:
         print("Invalid item!")
         continue
